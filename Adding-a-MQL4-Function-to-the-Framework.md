@@ -1,16 +1,13 @@
 This procedure shows how to add a MQL4 command/function to the framework. When deciding on whether it would be worthwhile to script the generation, I decided that I only need a handful of functions so the manual approach would be quicker for now. Atleast until it starts pissing me off.
 
-***
-
-**1. Update C# Base Strategy** 
-
-Add the method in C# code to MQL4CSharp.Base.Startegy. Put it under an existing category (ie. Orders, Objects) or create a new category. Overload methods where ever possible. Look at ObjectCreate methods as an example
-
-**2. Update C# Command ENUM**
+**1. Update C# Command ENUM**
 
 Add a new entry to the MQL4CSharp.Base.Enums.Command enum to match the command (this mustbe a 1:1 with a MQL command)
+Go to the MQL docs and add all methods (from the left) to enum list for a given function, even if just implementing one function.
 
-**3. Within the new method:**
+**2. Update C# Base Strategy** 
+
+Add the method in C# code to MQL4CSharp.Base.Startegy. Put it under an existing category (ie. Orders, Objects) or create a new category. Overload methods where ever possible. Look at ObjectCreate methods as an example
 
    - create a parameter list and add the method parameters
 
