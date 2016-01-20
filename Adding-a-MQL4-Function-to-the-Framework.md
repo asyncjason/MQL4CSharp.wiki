@@ -14,8 +14,8 @@ Add a new entry to the MQL4CSharp.Base.Enums.Command enum to match the command (
 
    - create a parameter list and add the method parameters
 
-```       List<Object> parameters = new List<Object>();
-            parameters.Add(chart_id);```
+```       List<Object> parameters = new List<Object>();```
+```            parameters.Add(chart_id);```
 
   - Call the ExecCommand method from CommandManager:
 
