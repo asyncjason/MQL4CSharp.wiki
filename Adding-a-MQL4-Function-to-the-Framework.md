@@ -36,7 +36,7 @@ return (bool) CommandManager.getInstance().GetCommandResult(); // change bool to
 ```
 
 
-**4. Add to MQL expert:**
+**3. Add to MQL expert:**
 
   - add a case to the switch in execute[ReturnType]Command to execute the MQL command (where returnType is bool, int, etc)
   - The id in the switch must equal the C# Command ENUM as above
