@@ -14,25 +14,32 @@ Add a new entry to the MQL4CSharp.Base.Enums.Command enum to match the command (
 
    - create a parameter list and add the method parameters
 
-```       List<Object> parameters = new List<Object>();```
-```            parameters.Add(chart_id);```
+```
+List<Object> parameters = new List<Object>(); 
+parameters.Add(chart_id);
+```
 
   - Call the ExecCommand method from CommandManager:
 
-```  CommandManager.getInstance().ExecCommand(Command.objectCreate1, parameters);```
+```
+CommandManager.getInstance().ExecCommand(Command.objectCreate1, parameters);
+```
 
  - Block the current Thread and check if the command is still running:
 
-```  while (CommandManager.getInstance().IsCommandRunning()) Thread.Sleep(1);```
+```
+while (CommandManager.getInstance().IsCommandRunning()) Thread.Sleep(1);
+```
 
  - Then return the result of the MQL command:
 
-```  return (bool) CommandManager.getInstance().GetCommandResult(); // change bool to mql function return type```
+```
+return (bool) CommandManager.getInstance().GetCommandResult(); // change bool to mql function return type
+```
 
 
 **4. Add to MQL expert:**
 
   - add a case to the switch in execute[ReturnType]Command to execute the MQL command (where returnType is bool, int, etc)
   - The id in the switch must equal the C# Command ENUM as above
-
 
