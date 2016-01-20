@@ -9,6 +9,7 @@ Go to the MQL docs and add all methods (from the left) to enum list for a given 
 
 Add the method in C# code to MQL4CSharp.Base.Startegy. Put it under an existing category (ie. Orders, Objects) or create a new category. Overload methods where ever possible. Look at ObjectCreate methods as an example
 
+Within the new method:
    - create a parameter list and add the method parameters
 
 ```
