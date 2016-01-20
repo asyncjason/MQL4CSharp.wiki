@@ -30,7 +30,7 @@ Add a new entry to the MQL4CSharp.Base.Enums.Command enum to match the command (
 ```  return (bool) CommandManager.getInstance().GetCommandResult(); // change bool to mql function return type```
 
 
-**4.** Add to MQL expert:
+**4. Add to MQL expert:**
 
   - add a case to the switch in execute[ReturnType]Command to execute the MQL command (where returnType is bool, int, etc)
   - The id in the switch must equal the C# Command ENUM as above
