@@ -10,7 +10,7 @@ Add the method in C# code to MQL4CSharp.Base.Startegy. Put it under an existing 
 
 Add a new entry to the MQL4CSharp.Base.Enums.Command enum to match the command (this mustbe a 1:1 with a MQL command)
 
-**Within the new method:**
+**3. Within the new method:**
 
    - create a parameter list and add the method parameters
 
