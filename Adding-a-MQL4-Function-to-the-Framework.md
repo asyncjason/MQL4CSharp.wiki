@@ -1,4 +1,4 @@
-This procedure shows how to add a MQL4 command/function to the framework. When deciding on whether it would be worthwhile to script the generation, I decided that I only need a handful of functions so the manual approach would be quicker for now. Atleast until it starts pissing me off.
+This procedure shows how to add a MQL4 command/function to the framework. When deciding on whether it would be worthwhile to script the generation, I decided that I only need a handful of functions so the manual approach would be quicker for now. Atleast until it starts pissing me off. (update, gonna move forward with automation here. it's the sensible approach)
 
 **1. Update C# Command ENUM**
 
